@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🐾 CORAÇÃO PELUDO
 
-## Getting Started
+\<p align="center">   \<strong>Projeto Integrador \</strong>\<br>   Desenvolvimento de um site para uma clínica veterinária. \</p>
 
-First, run the development server:
+---
+ 💗 Sobre o projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+O coração pekudo é um projeto que  foi desenvolvido como parte do Projeto Integrador para conclusão de um curso, com o objetivo de colocar em prática os conhecimentos adquiridos durante a formação.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A proposta consiste no desenvolvimento de um site para uma clínica veterinária, utilizando tecnologias de desenvolvimento web e integração com banco de dados.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Durante o desenvolvimento, foram aplicados conceitos de estruturação de páginas, estilização, programação e armazenamento de informações.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+ 🚀 Tecnologias utilizadas
 
-## Learn More
+As tecnologias utilizadas no desenvolvimento foram:
 
-To learn more about Next.js, take a look at the following resources:
+ Tecnologia |  Aplicação                       
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+ HTML5     >  Estruturação das páginas        
+ CSS3      > Estilização e identidade visual 
+ JavaScript > Programação e interatividade    
+ MongoDB   > Banco de dados não relacional   
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🛠️ Recursos e desenvolvimento
 
-## Deploy on Vercel
+O projeto reúne diferentes conhecimentos da área de desenvolvimento:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Estruturação de páginas utilizando HTML.
+- Criação e organização de estilos com CSS.
+- Implementação de funcionalidades utilizando JavaScript.
+- Integração com MongoDB para armazenamento de dados.
+- Aplicação prática dos conceitos estudados durante o curso.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🗄️ Banco de dados
+
+O projeto utiliza o MongoDB, um banco de dados não relacional (NoSQL), para integração e armazenamento de informações da aplicação.
+
+Essa implementação permitiu trabalhar com conceitos de persistência de dados e integração entre a aplicação web e o banco de dados.
+
+📚 Contexto acadêmico
+
+Este site foi desenvolvido como Projeto Integrador para a conclusão do curso de programador web.
+
+Mais do que desenvolver uma aplicação, o objetivo foi reunir e aplicar os conhecimentos adquiridos durante a formação, transformando o aprendizado em um projeto prático.
+
+🎯 Objetivo do projeto
+
+Colocar em prática os conhecimentos de desenvolvimento web, explorando a integração entre tecnologias de marcação, estilização, programação e banco de dados.
+
+👩‍💻 Considerações finais
+
+Este projeto representa uma etapa importante da minha jornada de aprendizado na área de tecnologia.
+
+Foi uma oportunidade de aplicar os conhecimentos adquiridos durante o curso, desenvolver habilidades práticas e compreender melhor como diferentes tecnologias podem trabalhar juntas na construção de uma aplicação.
+
+🚀 Como executar o projeto?
+
+Pré-requisitos
+- Node.js instalado.
+- MongoDB configurado.
+- Git instalado.
+  
+1. Clone o repositório
+git clone https://github.com/SEU-USUARIO/clinica_peludos.git
+
+2. Acesse a pasta
+cd clinica_peludos
+
+3. Instale as dependências
+npm install
+
+4. Configure o banco de dados
+Configure a conexão com o MongoDB de acordo com as variáveis de ambiente utilizadas no projeto.
+6. Execute a aplicação
+Consulte o script de inicialização definido no package.json para iniciar o servidor.
+
+\<p align="center">
+&#x20; 🐶 🐱 \<strong>Desenvolvido como Projeto Integrador — SENAC\</strong> 🐾
+\</p>
+
