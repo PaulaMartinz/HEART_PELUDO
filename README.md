@@ -72,6 +72,6 @@ Configure a conexão com o MongoDB de acordo com as variáveis de ambiente utili
 6. Execute a aplicação
 Consulte o script de inicialização definido no package.json para iniciar o servidor.
 
-\<p align="center">
-&#x20; 🐶 🐱 
+
+ 🐶 🐱 
 
