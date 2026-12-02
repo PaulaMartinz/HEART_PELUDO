@@ -58,16 +58,16 @@ Pré-requisitos
 - MongoDB configurado.
 - Git instalado.
   
-1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/clinica_peludos.git
+1. Clone o link do meu repositório
+git clone
 
-2. Acesse a pasta
+3. Acesse a pasta
 cd clinica_peludos
 
-3. Instale as dependências
+4. Instale as dependências
 npm install
 
-4. Configure o banco de dados
+5. Configure o banco de dados
 Configure a conexão com o MongoDB de acordo com as variáveis de ambiente utilizadas no projeto.
 6. Execute a aplicação
 Consulte o script de inicialização definido no package.json para iniciar o servidor.
