@@ -1,8 +1,5 @@
 # 🐾 CORAÇÃO PELUDO
 
-\<p align="center">   \<strong>Projeto Integrador \</strong>\<br>   Desenvolvimento de um site para uma clínica veterinária. \</p>
-
----
  💗 Sobre o projeto
 
 O coração pekudo é um projeto que  foi desenvolvido como parte do Projeto Integrador para conclusão de um curso, com o objetivo de colocar em prática os conhecimentos adquiridos durante a formação.
@@ -76,6 +73,5 @@ Configure a conexão com o MongoDB de acordo com as variáveis de ambiente utili
 Consulte o script de inicialização definido no package.json para iniciar o servidor.
 
 \<p align="center">
-&#x20; 🐶 🐱 \<strong>Desenvolvido como Projeto Integrador — SENAC\</strong> 🐾
-\</p>
+&#x20; 🐶 🐱 
 
