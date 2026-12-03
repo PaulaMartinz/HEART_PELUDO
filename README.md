@@ -2,7 +2,7 @@
 
  💗 Sobre o projeto
 
-O coração pekudo é um projeto que  foi desenvolvido como parte do Projeto Integrador para conclusão de um curso, com o objetivo de colocar em prática os conhecimentos adquiridos durante a formação.
+O coração peludo é um projeto que  foi desenvolvido como parte do Projeto Integrador para conclusão de um curso, com o objetivo de colocar em prática os conhecimentos adquiridos durante a formação.
 
 A proposta consiste no desenvolvimento de um site para uma clínica veterinária, utilizando tecnologias de desenvolvimento web e integração com banco de dados.
 
